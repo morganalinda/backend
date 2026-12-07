@@ -40,3 +40,5 @@ if(nome === 'lau'){
     console.log('Login incorreto !!')
 }
 
+// estrutura escolha
+let opcao = prompt()
